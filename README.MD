@@ -1,4 +1,4 @@
-# 🚀 Real-time CDC Pipeline: PostgreSQL → Kafka → Delta Lake
+#  Real-time CDC Pipeline: PostgreSQL → Kafka → Delta Lake
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
@@ -6,7 +6,7 @@
 
 > A production-ready Change Data Capture (CDC) pipeline with **Exactly-Once Semantics**, enabling real-time data synchronization from PostgreSQL to Delta Lake through Kafka and Spark Structured Streaming.
 
-## 📋 Table of Contents
+##  Table of Contents
 
 - [Overview](#overview)
 - [Architecture](#architecture)
@@ -19,7 +19,7 @@
 - [Contributing](#contributing)
 - [License](#license)
 
-## 🎯 Overview
+##  Overview
 
 This project implements a **real-time CDC pipeline** that captures every change in PostgreSQL and streams it to a Delta Lake (Lakehouse) with the following guarantees:
 
@@ -37,7 +37,7 @@ Designed for **e-commerce platforms** and **SaaS applications** that need:
 - Automatic schema synchronization
 - Scalable multi-tenant architecture
 
-## 🏗️ Architecture
+##  Architecture
 
 ┌─────────────┐         ┌──────────────┐         ┌─────────────┐
 │ PostgreSQL  │────────>│  Debezium    │────────>│   Kafka     │
@@ -58,7 +58,7 @@ Designed for **e-commerce platforms** and **SaaS applications** that need:
 
 See [DESIGN.md](docs/DESIGN.md) for detailed architecture.
 
-## ✨ Features
+##  Features
 
 ### Core Capabilities
 
@@ -76,7 +76,7 @@ See [DESIGN.md](docs/DESIGN.md) for detailed architecture.
 - **Monitoring**: Prometheus metrics + Grafana dashboards
 - **Observability**: Structured logging with trace IDs
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Layer | Technology | Version |
 |-------|------------|---------|
@@ -88,7 +88,7 @@ See [DESIGN.md](docs/DESIGN.md) for detailed architecture.
 | **Orchestration** | Kubernetes | 1.28+ |
 | **Monitoring** | Prometheus + Grafana | Latest |
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -144,7 +144,7 @@ scala> spark.read.format("delta").load("/delta/orders").show()
 
 See [infrastructure/kubernetes/README.md](infrastructure/kubernetes/README.md)
 
-## 📁 Project Structure
+##  Project Structure
 
 
 realtime-cdc-pipeline/
@@ -191,14 +191,14 @@ realtime-cdc-pipeline/
 
 
 
-## 📚 Documentation
+##  Documentation
 
 - **[Design Document](docs/DESIGN.md)**: Complete architecture and technical decisions
 - **[Setup Guide](docs/SETUP.md)**: Step-by-step installation
 - **[Troubleshooting](docs/TROUBLESHOOTING.md)**: Common problems and fixes
 - **[Performance Tuning](docs/PERFORMANCE.md)**: Optimization techniques
 
-## 📊 Performance
+##  Performance
 
 Benchmark results on **AWS m5.2xlarge** (8 vCPU, 32GB RAM):
 
@@ -211,7 +211,7 @@ Benchmark results on **AWS m5.2xlarge** (8 vCPU, 32GB RAM):
 | **Data Loss** | 0 (guaranteed) |
 | **Duplicates** | 0 (guaranteed) |
 
-## 🧪 Testing
+##  Testing
 ```bash
 # Unit tests
 pytest tests/unit/
@@ -223,23 +223,23 @@ pytest tests/integration/
 python scripts/load_test.py --records 10000
 ```
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) first.
 
-## 📄 License
+##  License
 
 This project is licensed under the MIT License - see [LICENSE](LICENSE) file for details.
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - Inspired by CDC implementations at Netflix, Uber, and Airbnb
 - Built with open-source technologies
 
-## 📧 Contact
+##  Contact
 
 For questions or support, please open an issue on GitHub.
 
 ---
 
-**⭐ If you find this project useful, please star it!**
+** If you find this project useful, please star it!**
